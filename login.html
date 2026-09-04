@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Potager Connect – Espace client</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<a class="skip-link" href="#main-content">Aller au contenu principal</a>
+
+<header class="topbar">
+  <div class="nav">
+    <a class="brand" href="index.html">
+      <span class="logo" aria-hidden="true">🌱</span>
+      <span>Potager Connect</span>
+    </a>
+    <nav class="nav-links" aria-label="Navigation principale">
+      <a href="offres.html">Nos offres</a>
+      <a href="index.html#comment-ca-marche" data-scroll>Comment ça marche</a>
+      <a href="index.html#temoignages" data-scroll>Témoignages</a>
+      <a href="offres.html">Commander</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main-content" class="container">
+  <div class="auth-wrap">
+    <div class="card auth-card">
+      <h1>Mon espace client</h1>
+      <p class="sub">Connectez-vous pour suivre votre potager, recevoir vos rappels et commander vos intrants.</p>
+      <form id="login-form">
+        <label for="email">Email</label>
+        <input id="email" type="email" required autocomplete="email" placeholder="vous@exemple.com" value="vous@exemple.com">
+        <label for="password">Mot de passe</label>
+        <input id="password" type="password" required autocomplete="current-password" placeholder="••••••••" value="••••••••">
+        <button class="btn btn-primary" type="submit">🌿 Se connecter</button>
+      </form>
+      <p class="auth-hint">Démo de portfolio : aucune donnée n'est envoyée à un serveur réel.</p>
+      <a class="auth-back" href="index.html">← Retour à l'accueil</a>
+    </div>
+  </div>
+</main>
+<div class="footer-space"></div>
+
+<script src="script.js"></script>
+</body>
+</html>

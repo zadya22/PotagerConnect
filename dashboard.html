@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Potager Connect – Mon potager</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<a class="skip-link" href="#main-content">Aller au contenu principal</a>
+
+<main class="container" style="padding-top:24px;padding-bottom:24px">
+  <section class="dashboard">
+    <aside class="card sidebar">
+      <div>
+        <a class="brand" href="index.html" style="font-size:24px"><span class="logo" aria-hidden="true">🌱</span><span>Potager<br>Connect</span></a>
+        <nav class="side-menu" aria-label="Navigation espace client">
+          <a class="side-link active" href="dashboard.html">🌱 Mon potager</a>
+          <a class="side-link" href="offres.html">🧴 Intrants</a>
+          <a class="side-link" href="especes.html">🪴 Espèces</a>
+          <a class="side-link" href="conseils.html">💬 Conseils</a>
+          <a class="side-link" href="parametres.html">⚙️ Paramètres</a>
+        </nav>
+      </div>
+      <a class="side-link" href="index.html">↩ Déconnexion</a>
+    </aside>
+
+    <section id="main-content" class="main">
+      <h2>Bonjour, Marie-Laure 🌿</h2>
+
+      <div class="card dash-card big-reminder">
+        <div class="icon-circle" aria-hidden="true">🔔</div>
+        <div class="content">
+          <h3>Rappel du jour</h3>
+          <p>Arrosez votre basilic ce matin · Votre compost est bientôt plein · Espacez vos semis de carottes</p>
+        </div>
+        <a class="btn btn-primary" href="conseils.html#arrosage-basilic" style="padding:18px 28px">Démarrer ›</a>
+      </div>
+
+      <div class="stat-grid">
+        <div class="card dash-card stat">
+          <div class="icon-circle" style="margin:0 auto 16px" aria-hidden="true">📅</div>
+          <div class="num">J+18</div>
+          <p class="muted">Depuis semis/plantation</p>
+        </div>
+        <a class="card dash-card stat" href="especes.html" style="display:block">
+          <div class="icon-circle" style="margin:0 auto 16px" aria-hidden="true">🌱</div>
+          <div class="num">3</div>
+          <p class="muted">Plantes en culture</p>
+        </a>
+        <div class="card dash-card stat">
+          <div class="icon-circle" style="margin:0 auto 16px" aria-hidden="true">◔</div>
+          <div class="num">85 %</div>
+          <p class="muted">Santé potager</p>
+        </div>
+      </div>
+
+      <div class="card dash-card" style="margin-top:20px">
+        <div class="feature-card" style="align-items:flex-start">
+          <div class="icon-circle" aria-hidden="true">🍃</div>
+          <div>
+            <h3>Conseil du moment</h3>
+            <p>C'est un excellent moment pour pailler autour des tomates pour conserver l'humidité et réduire la pousse de mauvaises herbes !</p>
+            <a href="conseils.html" style="color:var(--green);font-weight:700;font-size:15px;display:inline-block;margin-top:10px">Voir tous les conseils →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <aside class="right-col">
+      <div class="card dash-card"><h3 style="font-size:18px;margin-bottom:18px">Fonctionnalités MVP</h3></div>
+      <a class="card mvp-card is-link" href="conseils.html">
+        <div class="icon-circle" aria-hidden="true">📋</div>
+        <div><h3>Rappels automatiques</h3><p class="muted">Arrosage, taille, traitements</p></div>
+      </a>
+      <a class="card mvp-card is-link" href="conseils.html">
+        <div class="icon-circle" aria-hidden="true">🍃</div>
+        <div><h3>Conseils saisonniers</h3><p class="muted">Par type de plante</p></div>
+      </a>
+      <a class="card mvp-card is-link" href="offres.html">
+        <div class="icon-circle" aria-hidden="true">🗓️</div>
+        <div><h3>Commandes intrants</h3><p class="muted">En 1 clic depuis l'app</p></div>
+      </a>
+      <a class="card mvp-card is-link" href="especes.html">
+        <div class="icon-circle" aria-hidden="true">🫗</div>
+        <div><h3>Suivi de potager</h3><p class="muted">Espèce par espèce, mois par mois</p></div>
+      </a>
+      <a class="card mvp-card is-link" href="https://wa.me/22997654321" target="_blank" rel="noopener">
+        <div class="icon-circle" aria-hidden="true">💬</div>
+        <div><h3>Accès WhatsApp</h3><p class="muted">Conseils directs et rapides</p></div>
+      </a>
+    </aside>
+  </section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>

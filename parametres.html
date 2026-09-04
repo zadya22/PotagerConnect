@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Potager Connect – Paramètres</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<a class="skip-link" href="#main-content">Aller au contenu principal</a>
+
+<main class="container" style="padding-top:24px;padding-bottom:24px">
+  <section class="dashboard">
+    <aside class="card sidebar">
+      <div>
+        <a class="brand" href="index.html" style="font-size:24px"><span class="logo" aria-hidden="true">🌱</span><span>Potager<br>Connect</span></a>
+        <nav class="side-menu" aria-label="Navigation espace client">
+          <a class="side-link" href="dashboard.html">🌱 Mon potager</a>
+          <a class="side-link" href="offres.html">🧴 Intrants</a>
+          <a class="side-link" href="especes.html">🪴 Espèces</a>
+          <a class="side-link" href="conseils.html">💬 Conseils</a>
+          <a class="side-link active" href="parametres.html">⚙️ Paramètres</a>
+        </nav>
+      </div>
+      <a class="side-link" href="index.html">↩ Déconnexion</a>
+    </aside>
+
+    <section id="main-content" class="main" style="grid-column:span 2">
+      <a class="back-link" href="dashboard.html">← Retour à mon potager</a>
+      <h2 style="font-size:38px">Paramètres du compte</h2>
+
+      <div class="card dash-card" style="max-width:600px">
+        <div id="settings-saved" class="settings-saved">✅ Vos paramètres ont été enregistrés.</div>
+        <form id="settings-form" class="settings-form">
+          <div>
+            <label for="full-name">Nom complet</label>
+            <input id="full-name" type="text" value="Marie-Laure Adjovi" autocomplete="name">
+          </div>
+          <div>
+            <label for="email">Email</label>
+            <input id="email" type="email" value="marie-laure@exemple.com" autocomplete="email">
+          </div>
+          <div>
+            <label for="phone">Téléphone (WhatsApp)</label>
+            <input id="phone" type="tel" value="+229 97 65 43 21" autocomplete="tel">
+          </div>
+
+          <div class="toggle-row">
+            <div><strong>Rappels par notification</strong><p class="muted" style="margin:4px 0 0">Arrosage, taille, traitements</p></div>
+            <input type="checkbox" checked style="width:22px;height:22px">
+          </div>
+          <div class="toggle-row">
+            <div><strong>Conseils WhatsApp</strong><p class="muted" style="margin:4px 0 0">Messages directs de l'équipe</p></div>
+            <input type="checkbox" checked style="width:22px;height:22px">
+          </div>
+
+          <button class="btn btn-primary" type="submit" style="margin-top:10px">💾 Enregistrer</button>
+        </form>
+      </div>
+    </section>
+  </section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>

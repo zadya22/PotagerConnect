@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Potager Connect – Panier</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<a class="skip-link" href="#main-content">Aller au contenu principal</a>
+
+<header class="topbar">
+  <div class="nav">
+    <a class="brand" href="index.html">
+      <span class="logo" aria-hidden="true">🌱</span>
+      <span>Potager Connect</span>
+    </a>
+    <nav class="nav-links" aria-label="Navigation principale">
+      <a href="offres.html">Nos offres</a>
+      <a href="index.html#comment-ca-marche" data-scroll>Comment ça marche</a>
+      <a href="index.html#temoignages" data-scroll>Témoignages</a>
+      <a href="offres.html">Commander</a>
+      <a href="login.html" class="staff-link">🌿 Espace client</a>
+      <a class="cart" href="panier.html" aria-label="Voir le panier">🛒<span class="badge" hidden>0</span></a>
+    </nav>
+  </div>
+</header>
+
+<main id="main-content" class="container cart-wrap" style="padding:20px 0 40px">
+  <h1>Mon panier</h1>
+
+  <div id="cartMain">
+    <div id="cartList" class="cart-list"></div>
+
+    <div id="cartEmpty" class="card cart-empty" style="display:none">
+      <p style="font-size:19px;font-weight:700;margin:0 0 10px">Votre panier est vide</p>
+      <p style="margin:0 0 22px">Découvrez nos formules pour démarrer votre potager.</p>
+      <a class="btn btn-primary" style="display:inline-flex" href="offres.html">🌿 Voir les offres</a>
+    </div>
+
+    <div id="cartSummary" class="card cart-summary" style="display:none">
+      <div>Vous avez choisi <strong id="cartCount">0</strong> offre(s)</div>
+      <button id="checkoutBtn" class="btn btn-primary" type="button">✅ Valider ma commande</button>
+    </div>
+  </div>
+
+  <div id="confirmCard" class="card confirm-card">
+    <div class="check" aria-hidden="true">✅</div>
+    <h2 style="margin:0 0 10px">Commande envoyée !</h2>
+    <p style="color:var(--muted);margin:0 0 26px">Notre équipe vous contacte sous peu par WhatsApp pour finaliser l'installation.</p>
+    <a class="btn btn-primary" style="display:inline-flex" href="index.html">🌱 Retour à l'accueil</a>
+  </div>
+</main>
+<div class="footer-space"></div>
+
+<script src="script.js"></script>
+</body>
+</html>

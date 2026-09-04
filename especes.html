@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Potager Connect – Mes espèces</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<a class="skip-link" href="#main-content">Aller au contenu principal</a>
+
+<main class="container" style="padding-top:24px;padding-bottom:24px">
+  <section class="dashboard">
+    <aside class="card sidebar">
+      <div>
+        <a class="brand" href="index.html" style="font-size:24px"><span class="logo" aria-hidden="true">🌱</span><span>Potager<br>Connect</span></a>
+        <nav class="side-menu" aria-label="Navigation espace client">
+          <a class="side-link" href="dashboard.html">🌱 Mon potager</a>
+          <a class="side-link" href="offres.html">🧴 Intrants</a>
+          <a class="side-link active" href="especes.html">🪴 Espèces</a>
+          <a class="side-link" href="conseils.html">💬 Conseils</a>
+          <a class="side-link" href="parametres.html">⚙️ Paramètres</a>
+        </nav>
+      </div>
+      <a class="side-link" href="index.html">↩ Déconnexion</a>
+    </aside>
+
+    <section id="main-content" class="main" style="grid-column:span 2">
+      <a class="back-link" href="dashboard.html">← Retour à mon potager</a>
+      <h2 style="font-size:38px">Mes espèces en culture</h2>
+
+      <div class="species-grid">
+        <div class="card species-card">
+          <div class="s-head"><div class="icon-circle" aria-hidden="true">🌱</div><h3>Basilic</h3></div>
+          <p class="muted">Semé il y a 18 jours · Jardinière n°1</p>
+          <span class="badge2 warn">À arroser aujourd'hui</span>
+        </div>
+        <div class="card species-card">
+          <div class="s-head"><div class="icon-circle" aria-hidden="true">🥕</div><h3>Carottes</h3></div>
+          <p class="muted">Semé il y a 12 jours · Jardinière n°2</p>
+          <span class="badge2 warn">Semis à espacer</span>
+        </div>
+        <div class="card species-card">
+          <div class="s-head"><div class="icon-circle" aria-hidden="true">🍅</div><h3>Tomates</h3></div>
+          <p class="muted">Planté il y a 25 jours · Jardinière n°3</p>
+          <span class="badge2 ok">En bonne santé</span>
+        </div>
+      </div>
+
+      <div style="margin-top:30px">
+        <a class="btn btn-secondary" href="offres.html" style="display:inline-flex">🌿 Ajouter une nouvelle espèce</a>
+      </div>
+    </section>
+  </section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
